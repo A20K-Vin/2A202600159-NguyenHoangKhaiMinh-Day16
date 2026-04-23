@@ -1,0 +1,3 @@
+Tổng thời gian chạy: 10 phút
+
+Thay đổi: đổi model chạy do model gốc theo như bài nộp, khi run trên gpu theo hướng dẫn vẫn bị lỗi. (ảnh lỗi để trong folder screenshot)
